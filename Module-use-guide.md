@@ -7,6 +7,13 @@ At present, the module can only be installed locally. To do this:
 * Change directory (cd) into TES-analysis/module.
 * Execute `python -m pip install -e .`
 
+# Data unpacking
+
+```terminal
+cd module
+unzip data.zip
+```
+
 # Usage
 
 A Jupyter notebook is required for the interactive capabilities necessary for the workflow.
