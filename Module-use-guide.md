@@ -1,3 +1,5 @@
+The data is stored in .trc binary files. The are poduced by LeCroy oscilloscopes. Currently we do not support other data formats. 
+
 At present, the module can only be installed locally. To do this:
 
 # Installation
@@ -65,7 +67,7 @@ Secondary PCA is not automatically run with secondary KMeans because it provides
 
 ![pca2](https://github.com/nyuad-astroparticle/TES-analysis/blob/main/wiki_files/secondary_pca.PNG)
 
-It also requires you to provide `order` and `mysize` arguments. (Artem, please explain)
+It also requires you to provide `order` and `mysize` arguments. These are butterworth filtering algorithm. More one them [here](https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.butter.html)
 
 ## Secondary KMeans
 
