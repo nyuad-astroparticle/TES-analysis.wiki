@@ -12,7 +12,6 @@ At present, the module can only be installed locally. To do this:
 # Data unpacking
 
 ```terminal
-cd module
 unzip data.zip
 ```
 
