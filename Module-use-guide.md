@@ -43,7 +43,7 @@ Not triggered: 151
 ```python
 pca.KMeans_clustering(9)
 ```
-Insert an image of PCA + KMeans clustering here.
+![pca1](https://github.com/nyuad-astroparticle/TES-analysis/blob/main/wiki_files/pca.PNG)
 
 ## How to Click
 
@@ -54,7 +54,9 @@ Once the KMeans plot is loaded, you can click on either the cluster centers to v
 
 ## Secondary PCA
 
-Secondary PCA is not automatically run with secondary KMeans because it provides information on which dimensions to use for secondary KMeans clustering. This is determined by visual examination. (Insert an image of secondary PCA here)
+Secondary PCA is not automatically run with secondary KMeans because it provides information on which dimensions to use for secondary KMeans clustering. This is determined by visual examination.
+
+![pca2](https://github.com/nyuad-astroparticle/TES-analysis/blob/main/wiki_files/secondary_pca.PNG)
 
 It also requires you to provide `order` and `mysize` arguments. (Artem, please explain)
 
