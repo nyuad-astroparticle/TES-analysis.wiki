@@ -66,7 +66,7 @@ Secondary PCA is not automatically run with secondary KMeans because it provides
 
 ![pca2](https://github.com/nyuad-astroparticle/TES-analysis/blob/main/wiki_files/secondary_pca.PNG)
 
-It also requires you to provide `order` and `mysize` arguments. These are butterworth filtering algorithm. More one them [here](https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.butter.html)
+It also requires you to provide `order` and `mysize` arguments. These are from butterworth filtering algorithm. More on them [here](https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.butter.html)
 
 ## Secondary KMeans
 
