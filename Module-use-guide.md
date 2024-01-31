@@ -2,9 +2,10 @@ At present, the module can only be installed locally. To do this:
 
 # Installation
 
-* Activate a working conda environment.
+* Create the conda environment from `environment.yml` by `conda env create -f environment.yml`
+* Activate it by `conda activate tes`
 * Change directory (cd) into TES-analysis/module.
-* Execute `python -m pip install -e .`.
+* Execute `python -m pip install -e .`
 
 # Usage
 
