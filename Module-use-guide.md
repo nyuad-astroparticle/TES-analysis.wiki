@@ -1,4 +1,4 @@
-The data is stored in .trc binary files. The are poduced by LeCroy oscilloscopes. Currently we do not support other data formats. 
+The data is stored in .trc binary files. They are produced by LeCroy oscilloscopes. Currently we do not support other data formats. 
 
 At present, the module can only be installed locally. To do this:
 
@@ -62,7 +62,7 @@ Once the KMeans plot is loaded, you can click on either the cluster centers to v
 
 ## Secondary PCA
 
-Secondary PCA is not automatically run with secondary KMeans because it provides information on which dimensions to use for secondary KMeans clustering. This is determined by visual examination.
+Secondary PCA is not automatically run with secondary KMeans because it requires information on which dimensions to use for secondary KMeans clustering. This is determined by visual examination.
 
 ![pca2](https://github.com/nyuad-astroparticle/TES-analysis/blob/main/wiki_files/secondary_pca.PNG)
 
